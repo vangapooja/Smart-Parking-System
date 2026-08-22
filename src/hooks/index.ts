@@ -1,0 +1,4 @@
+/**
+ * Custom application hooks.
+ */
+export {};

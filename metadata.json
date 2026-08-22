@@ -1,0 +1,6 @@
+{
+  "name": "ParkIQ",
+  "description": "Smart Parking & Space Analytics web application for facility operations and Microsoft Fabric BI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
